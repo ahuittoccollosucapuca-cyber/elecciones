@@ -1,0 +1,20 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local (SQLite) - No queremos subirla porque usaremos MySQL/MariaDB
+*.sqlite3
+db.sqlite3
+
+# Archivos de medios (Fotos de candidatos subidas en local)
+media/
+
+# Configuraciones de editores
+.vscode/
+.idea/
